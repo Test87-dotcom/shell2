@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "locale": "English_United Kingdom.1252",
+  "metadata": {
+    "appmode": "jupyter-static",
+    "entrypoint": "stock-report-jupyter.ipynb"
+  },
+  "python": {
+    "version": "3.13.5",
+    "package_manager": {
+      "name": "pip",
+      "version": "26.0.1",
+      "package_file": "requirements.txt"
+    }
+  },
+  "files": {
+    "stock-report-jupyter.ipynb": {
+      "checksum": "7b440d8695aa79f39375ae9ea02ce7ae"
+    },
+    "requirements.txt": {
+      "checksum": "b405f8f0ab119278878b09550e254af7"
+    }
+  }
+}
